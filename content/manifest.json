@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 13,
+  "contentVersion": 14,
   "minAppVersionCode": 12,
-  "packUrl": "https://raw.githubusercontent.com/evergreen96/astronomical_object/main/content/packs/content-v13.json",
-  "sha256": "d25ea6f5d72f348b77ebc08bed24f9db69d5cc356fa1b00d1d1aaba5ff5d0aa6",
-  "publishedAt": "2026-12-12T07:49:29Z"
+  "packUrl": "https://raw.githubusercontent.com/evergreen96/astronomical_object/main/content/packs/content-v14.json",
+  "sha256": "26b5e2fc3fc3b6c930b4b3a9c3de58e284c725ab20bd46fbb81932c6fb6ff540",
+  "publishedAt": "2026-12-12T09:10:10Z"
 }
